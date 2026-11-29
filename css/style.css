@@ -31,3 +31,7 @@
 .roadmap-grid p{font-size:12px;color:var(--muted);margin-top:8px}
 @media(max-width:760px){.corebit-grid{grid-template-columns:1fr;gap:28px}.corebit-panels{grid-template-columns:1fr}.roadmap-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.roadmap-grid{grid-template-columns:1fr}}
+
+.visual-code,.visual-java,.visual-python{background:radial-gradient(circle at 50% 50%,rgba(94,234,212,.17),transparent 48%),linear-gradient(135deg,#183149,#101a2b)}
+.code-mark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5px;font:800 58px Manrope;color:#e6f2fb;letter-spacing:-3px}
+.code-mark span{color:var(--accent);font-size:30px}
